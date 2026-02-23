@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka&display=swap');
+body{
+ background: #523F38;
+}
+h1{
+  font-size: 6vw;
+  font-family:"Fredoka";
+}
+p{
+   font-size: 5vw;
+  font-family:"Fredoka";
+}
+.container{
+  max-width: 500px;
+  margin: 0 auto;
+   background: #2a6431;
+  padding: 20px;
+  border-radius: 5px;
+}
+.face{
+  width:100%;
+  height: auto;
+}
+button{
+  background: #f7d002;
+  color: white;
+  font-family:"Fredoka";
+}
+input{
+  font-size: 5vw;
+  font-family:"Fredoka";
+}
